@@ -30,3 +30,7 @@ An automated lead-generation suite designed to extract, deduplicate, and export 
    ```bash
    python gui_app.py
    ```
+
+## Responsible use
+
+Automation for WhatsApp data you own or have permission to process. Respect platform terms, privacy and consent; do not collect or reuse personal data without a lawful basis.
